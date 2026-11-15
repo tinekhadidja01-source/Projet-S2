@@ -213,7 +213,7 @@ if (isset($_POST['ajoutfil'])) {
                    $classe_icone=$icones_filieres[$f['code']] ?? 'fa-graduation-cap'  
                    ?>
                      <!-- Cards 1 -->
-                     <div class="rounded-xl border border-gray-300 bg-white p-5 shadow-sm ">
+                     <div class="rounded-xl border border-gray-300 bg-white p-5 shadow-sm transition-all duration-300 ease-in-out hover:-translate-y-1 hover shadow:lg hover:border-red-500/30 ">
                         <!-- Icon + code -->
                         <div class="mb-4 flex items-center justify-between">
 

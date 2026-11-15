@@ -323,12 +323,12 @@ if (isset($_POST['ajout'])) {
                </div>
 
 
-               <div class="mt-5 gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+               <div class="mt-5 gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 ">
                   <?php foreach ($_SESSION["classes"] as $c):
                    $classe_icone=$icones_classes[$c['code']] ?? 'fa-graduation-cap'  
                    ?>
                   <!-- Cards 1 -->
-                  <div class="rounded-xl border border-gray-300 bg-white p-5 shadow-sm ">
+                  <div class="rounded-xl transition-all duration-300 ease-in-out hover:-translate-y-1 hover shadow:lg hover:border-red-500/30 border border-gray-300 bg-white p-5 shadow-sm ">
                      <!-- Icon + code -->
                      <div class="flex justify-between">
                         <div class="mb-4 flex flex-col">
