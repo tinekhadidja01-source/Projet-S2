@@ -365,8 +365,8 @@ foreach($_SESSION["etudiants"] as $e){
                         </div>
 
                         <!-- ICONE -->
-                        <div class="flex h-11  w-11 items-center border border-red-200 justify-center rounded-lg bg-red-50 text-[#DD3333] ">
-                           <i class="fa-solid fa-venus text-lg w-4 border border-black"></i>
+                        <div class="flex h-11 w-11 items-center border border-red-200 justify-center rounded-lg bg-red-50 text-[#DD3333] ">
+                           <i class="fa-solid fa-venus text-lg w-4"></i>
                         </div>
 
                      </div>
