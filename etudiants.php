@@ -460,8 +460,6 @@ if (isset($_POST['ajout'])) {
                   </div>
                </div>
 
-
-
             </div>
 
             <!-- footer -->
