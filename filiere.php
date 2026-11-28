@@ -185,7 +185,7 @@ if (isset($_POST['ajoutfil'])) {
                <div class=" flex justify-between items-center">
 
                   <div>
-                     <h2 class="text-[16px] lg:text-[23px] font-bold text-gray-900">
+                     <h2 class="text-[18px] lg:text-[23px] font-bold text-gray-900">
                         Filières
                      </h2>
 
