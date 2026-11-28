@@ -162,7 +162,7 @@ foreach($_SESSION["etudiants"] as $e){
                <!--TITRE -->
                <div>
 
-                  <h2 class="text-[16px] lg:text-[23px] font-bold text-gray-900">
+                  <h2 class="text-[20px] lg:text-[23px] font-bold text-gray-900">
                      Bonjour, admin👋
                   </h2>
 
