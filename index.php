@@ -1,11 +1,11 @@
-<?php 
-require_once'datas.php';
-$garcons=0;
-$filles=0;
-foreach($_SESSION["etudiants"] as $e){
-   if($e["sexe"]==="M"){
+<?php
+require_once 'datas.php';
+$garcons = 0;
+$filles = 0;
+foreach ($_SESSION["etudiants"] as $e) {
+   if ($e["sexe"] === "M") {
       $garcons++;
-   }elseif($e["sexe"]==="F"){
+   } elseif ($e["sexe"] === "F") {
       $filles++;
    }
 }
@@ -88,7 +88,7 @@ foreach($_SESSION["etudiants"] as $e){
          <div class="border-b border-red-400/50 "></div>
          <div class="w-[85%] mx-auto">
 
-            <a href=""
+            <a href="deconnexion.php"
                class=" mb-3 mt-3 flex px-7 py-2 gap-6 mx-auto items-center border border-red-300 rounded-sm hover:bg-red-700 text-sm font-regular ">
                <span class="ml-8">Déconnexion</span>
                <i class="fa-solid fa-arrow-right-from-bracket text-sm w-5"></i>
@@ -281,7 +281,7 @@ foreach($_SESSION["etudiants"] as $e){
                            </p>
 
                            <p class="mt-2 text-xl lg:text-2xl font-bold text-gray-900">
-                             <?= count($_SESSION["etudiants"]) ?>
+                              <?= count($_SESSION["etudiants"]) ?>
                            </p>
 
                            <p class="mt-1 text-xs text-gray-400">
@@ -326,8 +326,8 @@ foreach($_SESSION["etudiants"] as $e){
                               </p>
 
                               <span class="mb-1 text-xs text-gray-400">
-                                <?= count($_SESSION["etudiants"])> 0
-                                ?round(($garcons / count($_SESSION["etudiants"])) *100, 1): 0?>%
+                                 <?= count($_SESSION["etudiants"]) > 0
+                                    ? round(($garcons / count($_SESSION["etudiants"])) * 100, 1) : 0 ?>%
                               </span>
 
                            </div>
@@ -358,8 +358,8 @@ foreach($_SESSION["etudiants"] as $e){
                               </p>
 
                               <span class="mb-1 text-xs text-gray-400">
-                                  <?= count($_SESSION["etudiants"])> 0
-                                ?round(($filles / count($_SESSION["etudiants"])) *100, 1): 0?>%
+                                 <?= count($_SESSION["etudiants"]) > 0
+                                    ? round(($filles / count($_SESSION["etudiants"])) * 100, 1) : 0 ?>%
                               </span>
                            </div>
 
@@ -391,7 +391,7 @@ foreach($_SESSION["etudiants"] as $e){
                      </div>
                   </div>
 
-                  
+
                   <!-- les barres + textes -->
                   <div class=" mt-5 flex flex-col">
 
@@ -406,7 +406,7 @@ foreach($_SESSION["etudiants"] as $e){
 
                         <!-- barre rouge -->
                         <div class="mt-1 rounded-full h-2 bg-gray-100">
-                           <div class="rounded-full h-2 bg-[#DD3333]" ></div>
+                           <div class="rounded-full h-2 bg-[#DD3333]"></div>
                         </div>
                      </div>
 
@@ -514,6 +514,8 @@ foreach($_SESSION["etudiants"] as $e){
             </div>
 
          </div>
+      </div>
+   </div>
 
 </body>
 

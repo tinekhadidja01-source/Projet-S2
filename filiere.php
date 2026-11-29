@@ -113,7 +113,7 @@ if (isset($_POST['ajoutfil'])) {
 
          <div class="w-[85%] mx-auto">
 
-            <a href=""
+            <a href="deconnexion.php"
                class=" mb-3 mt-3 flex px-7 py-2 gap-6 mx-auto items-center border border-red-300 rounded-sm hover:bg-red-700 text-sm font-regular ">
                <span class="ml-8">Déconnexion</span>
                <i class="fa-solid fa-arrow-right-from-bracket text-sm w-5"></i>
